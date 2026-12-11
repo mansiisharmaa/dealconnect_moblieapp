@@ -2,11 +2,13 @@
 
 DealConnect is a Flutter app for managing deals with buyer, seller, and admin roles. The project uses Firebase Authentication for sign-in and Cloud Firestore for role and deal data.
 
-## Screenshot
+## Screenshots
 
-<img src="dealconnect.jpg" alt="DealConnect sign-in screen" width="320">
+| Buyer dashboard · Demo data | Sign-in |
+| --- | --- |
+| <img src="dealconnect-dashboard-demo.jpg" alt="DealConnect buyer dashboard with fictional listings" width="300"> | <img src="dealconnect.jpg" alt="DealConnect sign-in screen" width="300"> |
 
-Captured from the running Flutter web build at a phone-sized viewport.
+Captured from the running Flutter web build at a phone-sized viewport. The dashboard uses fictional property listings and an illustrative listing photo.
 
 ## Workflow
 
@@ -29,3 +31,4 @@ flutter run
 ```
 
 [View the developer portfolio](https://mansiisharmaa.github.io/myportfolio/#dealconnect)
+
