@@ -10,6 +10,12 @@ DealConnect is a Flutter app for managing deals with buyer, seller, and admin ro
 
 Captured from the running Flutter web build at a phone-sized viewport. The dashboard uses fictional property listings and an illustrative listing photo.
 
+<details>
+  <summary>Play GIF preview</summary>
+  <p><img src="dealconnect-preview.gif" alt="DealConnect sign-in and demo buyer dashboard" width="320"></p>
+  <p>Slideshow of screenshots from the running Flutter app.</p>
+</details>
+
 ## Workflow
 
 1. A buyer or seller registers.
@@ -31,4 +37,5 @@ flutter run
 ```
 
 [View the developer portfolio](https://mansiisharmaa.github.io/myportfolio/#dealconnect)
+
 
